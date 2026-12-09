@@ -13,8 +13,8 @@ I build **local-first AI agent systems**, **deterministic execution gates**, and
   - **Hardware-Backed Approval:** Apple Secure Enclave `ECDSA P-256` Face ID signing + single-use 90s SQLite nonces (`2.37 ms` mean verification).
   - **Local Apple Silicon Inference (M4 Pro · 48 GB):** Deterministic multi-model router across 6 Ollama models — up to `75.8 tok/s` (`qwen3-coder:30b` MoE, `280 ms` TTFT) and `51.6 tok/s` (`qwen2.5vl:7b`).
   - **Testing:** `60/60` passing `pytest` unit/integration tests · `30/30` self-authored eval harness · 20-case adaptive red-team suite.
-- **[Workstation — Native iOS Telemetry & Task Companion (MCP Server)](https://github.com/tuong-minh-nguyen-ntm/workstation)**
-  - Native SwiftUI / SwiftData iOS companion exposing tasks, reminders, and telemetry directly to AI Workroom via MCP over a private WireGuard/Tailscale network using deterministic UUIDv5 upserts.
+- **[Workstation — Native iOS Telemetry & Task Companion](https://github.com/tuong-minh-nguyen-ntm/workstation)**
+  - Native SwiftUI / SwiftData iOS companion syncing projects, tasks, and reminders with AI Workroom REST endpoints over a private WireGuard/Tailscale network using deterministic UUIDv5 upserts.
 - **[Technical Draft (Unpublished) — Lightweight Hardware-Backed Zero-Trust for Local AI Agents](https://github.com/tuong-minh-nguyen-ntm/ai-workroom-zerotrust/blob/main/docs/ZEROTRUST_RESEARCH_ABSTRACT_EN.md)**
   - 1-page technical draft and interactive 6-stage telemetry dashboard (`security-dashboard.html`).
 
