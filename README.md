@@ -1,36 +1,37 @@
 # Hi, I'm Tuong Minh Nguyen 👋
 
-### Rising 3rd-Year Integrated Circuit Design Student @ Eastern International University (EIU) · Local AI Agent Systems & Hardware-Backed Zero-Trust Security
+### Rising 3rd-Year Electronics and Telecommunications Engineering Student @ Eastern International University (EIU) · Local AI Agents & Python Engineering
 
-I build **local-first autonomous AI agents**, **hardware-assisted cryptographic security gates**, and **reproducible LLM evaluation & red-teaming pipelines** in **Python** and **Swift**—applying a silicon-level mindset (roots of trust, memory hierarchy, deterministic state machines) to practical AI systems engineering.
+I build **local-first AI agent systems**, **deterministic execution gates**, and **automated LLM evaluation pipelines** in **Python** and **Swift**—applying a hardware-systems mindset to practical AI engineering.
 
 ---
 
 ### 🔬 Featured Engineering & Research
 
-- **[AI Workroom V3.1 — Autonomous Local Multi-Agent OS & Zero-Trust Control Plane](https://github.com/tuong-minh-nguyen-ntm/ai-workroom-zerotrust)**
-  - **100% deterministic attack containment (`400/400`, 95% Wilson CI: `99.0–100%`)** with **`0.69 ms`** mean gate latency and **`0.0%`** false positives vs. Prompt-Only (`0%`) and Static Token (`25%`) baselines.
-  - **Hardware Root-of-Trust:** Non-extractable **Apple Secure Enclave ECDSA P-256** signing (`.biometryCurrentSet` Face ID) + atomic single-use 90s SQLite nonces (`2.37 ms` mean verification).
-  - **Local Apple Silicon Inference (M4 Pro · 48 GB):** Deterministic multi-agent router (`0.30 ms`) orchestrating 6 Ollama models — **`75.8 tok/s`** (`qwen3-coder:30b` MoE), **`51.6 tok/s`** (`qwen2.5vl:7b`), **`25.2 tok/s`** (`qwen3:14b`, **`0 MB` swap**).
-  - **Verified Quality:** **`60/60` `pytest`** passing · **`30/30` Eval Harness (100%)** · 20-case adaptive red-team suite.
-- **[Zero-Trust Research Abstract — Lightweight Hardware-Backed Zero-Trust for Autonomous Local AI Agents](https://github.com/tuong-minh-nguyen-ntm/ai-workroom-zerotrust/blob/main/docs/ZEROTRUST_RESEARCH_ABSTRACT_EN.md)**
-  - 1-page English technical preprint & interactive 6-stage Zero-Trust security dashboard (`security-dashboard.html`).
-- **AgentFlow & Workstation (Swift 6 / SwiftUI):** Visual multi-modal iOS AI pipeline builder & cross-device telemetry companion over WireGuard/Tailscale.
+- **[AI Workroom V3.1 — Local Multi-Agent Platform & Zero-Trust Execution Gate](https://github.com/tuong-minh-nguyen-ntm/ai-workroom-zerotrust)**
+  - **Self-Authored Security Benchmark:** Blocked `400/400` prompt-injection attacks (`0.0%` false positives, `0.69 ms` mean gate latency) vs. Prompt-Only (`0%`) and Static Token (`25%`) baselines *(independent third-party validation pending)*.
+  - **Hardware-Backed Approval:** Apple Secure Enclave `ECDSA P-256` Face ID signing + single-use 90s SQLite nonces (`2.37 ms` mean verification).
+  - **Local Apple Silicon Inference (M4 Pro · 48 GB):** Deterministic multi-model router across 6 Ollama models — up to `75.8 tok/s` (`qwen3-coder:30b` MoE, `280 ms` TTFT) and `51.6 tok/s` (`qwen2.5vl:7b`).
+  - **Testing:** `60/60` passing `pytest` unit/integration tests · `30/30` self-authored eval harness · 20-case adaptive red-team suite.
+- **[Workstation — Native iOS Telemetry & Task Companion (MCP Server)](https://github.com/tuong-minh-nguyen-ntm/workstation)**
+  - Native SwiftUI / SwiftData iOS companion exposing tasks, reminders, and telemetry directly to AI Workroom via MCP over a private WireGuard/Tailscale network using deterministic UUIDv5 upserts.
+- **[Technical Draft (Unpublished) — Lightweight Hardware-Backed Zero-Trust for Local AI Agents](https://github.com/tuong-minh-nguyen-ntm/ai-workroom-zerotrust/blob/main/docs/ZEROTRUST_RESEARCH_ABSTRACT_EN.md)**
+  - 1-page technical draft and interactive 6-stage telemetry dashboard (`security-dashboard.html`).
 
 ---
 
 ### 🛠 Core Stack
 
 ```text
-Languages      : Python 3 (FastAPI, asyncio, pytest, SQLite WAL/FTS5, NumPy, cryptography) · Swift / SwiftUI · JS/HTML/CSS · Bash
-AI & Eval      : ReAct Agent Loops · Multi-Agent Routing · Hybrid RAG (bge-m3) · Ollama Metal · MLX-LM · Red-Teaming & Grounding
-Security & Edge: ECDSA P-256 (Secure Enclave) · Zero-Trust Taint/Risk Gates · Argv Sandboxing · WireGuard / Tailscale Mesh
-Academic Focus : Integrated Circuit Design @ Eastern International University (EIU, 2025–2029) · Materials Technology
+Languages & Backend : Python 3 (FastAPI, asyncio, pytest, SQLite WAL/FTS5, Pydantic, NumPy, cryptography) · Swift / SwiftUI · Bash
+AI Agents & Eval    : ReAct Agent Loops · Multi-Model Routing · Hybrid RAG (bge-m3 + FTS5) · Ollama (Metal) · MLX-LM · MCP Integration
+Security & Testing  : Prompt-Injection Taint Tracking · Argv Shell Sandboxing · ECDSA P-256 Hardware Signing · Self-Authored Red-Teaming
+Education           : B.Eng. in Electronics and Telecommunications Engineering @ Eastern International University (EIU, 2025–2029)
 ```
 
 ---
 
 ### 🌐 Languages & Collaboration
-- **Vietnamese** (Native) · **English** (Academic/Technical · IELTS 6.0–6.5) · **German** (A1/A2)
-- Open to **Remote AI Agent / Python Engineering Internships** and **Bilingual STEM / AI Evaluation & Red-Teaming** engagements.
+- **Vietnamese** (Native) · **English** (Upper-Intermediate · IELTS 6.0–6.5, technical reading & documentation)
+- Open to **Remote / Async-Ready AI Agent & Python Engineering Internships** (`20–25 hrs/week`, GMT+7).
 - 🔗 LinkedIn: [linkedin.com/in/tuong-minh-nguyen-ntm](https://www.linkedin.com/in/tuong-minh-nguyen-ntm/) · 💻 GitHub: [github.com/tuong-minh-nguyen-ntm](https://github.com/tuong-minh-nguyen-ntm)
